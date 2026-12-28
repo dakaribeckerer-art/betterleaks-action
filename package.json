@@ -7,11 +7,33 @@
   "engines": {
     "node": ">=24.0.0"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dakaribeckerer-art/betterleaks-action.git"
+  },
+  "keywords": [
+    "github-action",
+    "betterleaks",
+    "gitleaks",
+    "secret-scanning",
+    "sarif",
+    "node24",
+    "appsec",
+    "ci"
+  ],
+  "files": [
+    "dist",
+    "rules",
+    "action.yml",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "bin": {
     "betterleaks-action": "./dist/cli.js"
   },
   "scripts": {
-    "build": "tsup src/cli.ts --format esm --dts --clean",
+    "build": "tsup",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "prepublishOnly": "npm run typecheck && npm test && npm run build"

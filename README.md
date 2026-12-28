@@ -2,6 +2,8 @@
 
 Scan Git history or directory contents for leaked credentials with Betterleaks v1.9.0. The GitHub Action runs on Node 24 and can write SARIF, a job summary, and a pull request comment.
 
+![Betterleaks Node 24 Action Demo](assets/demo.gif)
+
 ## Migrate a GitHub Actions workflow
 
 Replace the `uses` step for `gitleaks/gitleaks-action@v2` or `DariuszPorowski/github-action-gitleaks` with the following workflow. Substitute your action repository and release ref for `YOUR-ORG/betterleaks-action@v0.1.0`. Keep `fetch-depth: 0` so a Git scan can see the full history.
