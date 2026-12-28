@@ -53,7 +53,7 @@ export async function postPrComment(cfg: PrCommentConfig): Promise<{ ok: boolean
         Authorization: `Bearer ${cfg.token}`,
         Accept: "application/vnd.github+json",
         "Content-Type": "application/json",
-        "User-Agent": "af-lite-node24-action",
+        "User-Agent": "betterleaks-action/0.1.0",
       },
       body: JSON.stringify({ body: cfg.body }),
       signal: controller.signal,
