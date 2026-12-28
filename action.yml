@@ -1,5 +1,37 @@
 name: "betterleaks-action"
 description: "Drop-in Node 24 GitHub Action for Betterleaks v1.9.0 with SARIF, PR comments, and .gitleaks.toml compatibility"
+inputs:
+  path:
+    description: "Directory to scan, relative to GITHUB_WORKSPACE."
+    default: "."
+  scan-mode:
+    description: "Scan Git history (git) or files in the directory (dir)."
+    default: "git"
+  config-path:
+    description: "Path to a Betterleaks or Gitleaks TOML config, relative to the scan directory."
+  redact:
+    description: "Redact detected secrets in reports. This version always redacts reports."
+    default: "true"
+  fail-on-findings:
+    description: "Fail the step when Betterleaks reports findings."
+    default: "true"
+  sarif-output:
+    description: "Path to write the SARIF 2.1.0 report, relative to GITHUB_WORKSPACE."
+  comment-pr:
+    description: "Post the scan summary as a PR comment using GITHUB_TOKEN."
+    default: "false"
+  rules-pack:
+    description: "Additional detection rules. Choose none or modern-2026."
+    default: "none"
+  license-key:
+    description: "Offline license for modern-2026 when BETTERLEAKS_LICENSE_PUBLIC_KEY is set."
+  binary-path:
+    description: "Path to an existing Betterleaks executable, relative to GITHUB_WORKSPACE."
+outputs:
+  findings-count:
+    description: "Number of findings reported by Betterleaks."
+  sarif-path:
+    description: "Absolute path to the saved SARIF report, or empty when no file was requested."
 runs:
-  using: "node24"
-  main: "dist/cli.js"
+  using: 'node24'
+  main: 'dist/cli.js'
