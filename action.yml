@@ -1,0 +1,5 @@
+name: "betterleaks-action"
+description: "Drop-in Node 24 GitHub Action for Betterleaks v1.9.0 with SARIF, PR comments, and .gitleaks.toml compatibility"
+runs:
+  using: "node24"
+  main: "dist/cli.js"
