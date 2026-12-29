@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "Drop-in Node 24 GitHub Action for Betterleaks v1.9.0 with SARIF, PR comments, and .gitleaks.toml compatibility",
   "license": "MIT",
+  "author": "Parr Shannon (dakaribeckerer-art) <229112253+dakaribeckerer-art@users.noreply.github.com>",
   "type": "module",
   "engines": {
     "node": ">=24.0.0"
